@@ -1,4 +1,4 @@
-**Ali Muhammad · Backend Engineering & Applied AI**  
+**Muhammad Ali · Backend Engineering & Applied AI**  
 *Artificial Intelligence student · Open to internships and junior engineering roles*
 
 ```text
