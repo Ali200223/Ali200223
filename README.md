@@ -16,7 +16,7 @@ I like questions I can turn into tests. Can two withdrawals spend the same balan
 
 ## Featured projects
 
-### [CryptoWeb](https://github.com/Ali200223/blockchain) · Trading simulation & blockchain
+### [CryptoWeb](https://github.com/Ali200223/CryptoWeb) · Trading simulation & blockchain
 
 I designed the core backend, authentication, wallet accounting and audit ledgers for our three-person university project. I built the handshake between our two Node.js services so the market service could request wallet operations while the core API handled authorization and balance changes.
 
